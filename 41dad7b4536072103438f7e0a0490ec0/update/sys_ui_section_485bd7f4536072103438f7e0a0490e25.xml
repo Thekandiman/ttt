@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Resolution Information" section_id="485bd7f4536072103438f7e0a0490e25" sys_domain="global" table="x_165656_tax_tax" version="3" view="case">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolved_by</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>0c5bd7f4536072103438f7e0a0490e27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>closed_by</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>885bd7f4536072103438f7e0a0490e29</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolution_code</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>885bd7f4536072103438f7e0a0490e26</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>085bd7f4536072103438f7e0a0490e28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolved_at</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>005bd7f4536072103438f7e0a0490e27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>closed_at</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>8c5bd7f4536072103438f7e0a0490e28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>845bd7f4536072103438f7e0a0490e27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cause</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>045bd7f4536072103438f7e0a0490e29</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>close_notes</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>805bd7f4536072103438f7e0a0490e28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>notes_to_comments</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_id>005bd7f4536072103438f7e0a0490e2a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_165656_tax_tax" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">485bd7f4536072103438f7e0a0490e25</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Resolution Information</caption>
+            <header>false</header>
+            <name>x_165656_tax_tax</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:26:11</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>485bd7f4536072103438f7e0a0490e25</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_165656_tax_tax</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Tax" source="x_165656_tax">41dad7b4536072103438f7e0a0490ec0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tax">41dad7b4536072103438f7e0a0490ec0</sys_scope>
+            <sys_update_name>sys_ui_section_485bd7f4536072103438f7e0a0490e25</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:26:11</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Case" name="case">0473cb7053ac32103438f7e0a0490ee0</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

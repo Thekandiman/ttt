@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="eabb5738536072103438f7e0a0490ef3" sys_domain="global" table="sn_customerservice_ler" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:28:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f6bb9738536072103438f7e0a0490e27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_customerservice_ler" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">eabb5738536072103438f7e0a0490ef3</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">babb9738536072103438f7e0a0490e17</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:28:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:27:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b6bb9738536072103438f7e0a0490e17</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_customerservice_ler" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">eabb5738536072103438f7e0a0490ef3</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">bebb9738536072103438f7e0a0490e10</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:27:59</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:27:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e6bb5738536072103438f7e0a0490efd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_customerservice_ler" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">eabb5738536072103438f7e0a0490ef3</sys_ui_form>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">62bb5738536072103438f7e0a0490ef6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:27:59</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:27:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>babb9738536072103438f7e0a0490e10</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_customerservice_ler" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">eabb5738536072103438f7e0a0490ef3</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="sn_customerservice_ler" sys_domain="global" view="0473cb7053ac32103438f7e0a0490ee0">eabb5738536072103438f7e0a0490efd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:27:59</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>sn_customerservice_ler</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 13:27:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>eabb5738536072103438f7e0a0490ef3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sn_customerservice_ler</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Tax" source="x_165656_tax">41dad7b4536072103438f7e0a0490ec0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tax">41dad7b4536072103438f7e0a0490ec0</sys_scope>
+            <sys_update_name>sys_ui_form_sections_eabb5738536072103438f7e0a0490ef3</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 13:27:59</sys_updated_on>
+            <sys_user/>
+            <view display_value="Case" name="case">0473cb7053ac32103438f7e0a0490ee0</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

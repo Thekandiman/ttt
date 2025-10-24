@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a32bd3f4536072103438f7e0a0490e97" extends="sn_customerservice_ler" label="Tax" max_length="40" name="x_165656_tax_tax" type="collection"/>
+</database>
